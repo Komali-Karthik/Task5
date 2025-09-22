@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am learning web development. This is my final project demo.</p>
+   
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+      <h3>E-commerce Website</h3>
+      <p>A demo shopping site built using HTML, CSS, and JavaScript.</p>
+      <a href="ecommerce.html" class="btn">Visit E-commerce Demo</a>
+    </div>
+    <div class="card">
+      <h3>Blog Website</h3>
+      <p>A simple blog platform with responsive design.</p>
+      <a href="blog.html" class="btn">Visit Blog Demo</a>
+    </div>
+  </section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form id="contactForm" class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Message" rows="4"></textarea>
+    <button type="submit">Send</button>
+  </form>
+  <p id="msg"></p>
+</section>
+
+</body>
+</html>
